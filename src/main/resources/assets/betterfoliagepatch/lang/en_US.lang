@@ -1,0 +1,25 @@
+betterfoliagepatch.config.general=General
+betterfoliagepatch.config.general.debugMode=Debug Logging
+
+betterfoliagepatch.config.physics=Leaf Physics
+betterfoliagepatch.config.physics.enabled=Enabled
+
+betterfoliagepatch.config.wind=Wind
+betterfoliagepatch.config.wind.enabled=Weather Driven Wind
+betterfoliagepatch.config.wind.calmDimensions=Calm Dimensions
+
+betterfoliagepatch.config.spawning=Spawning
+betterfoliagepatch.config.spawning.spreadSpawns=Spread Under Blocks
+betterfoliagepatch.config.spawning.leavesOnHit=Leaves On Hit
+betterfoliagepatch.config.spawning.decayBursts=Decay Bursts
+betterfoliagepatch.config.spawning.decayBurstLeaves=Leaves Per Burst
+betterfoliagepatch.config.spawning.decayBurstRange=Burst Range
+betterfoliagepatch.config.spawning.decayBurstsPerTick=Bursts Per Tick
+
+betterfoliagepatch.config.snowflakes=Snowflakes
+betterfoliagepatch.config.snowflakes.enabled=Enabled
+betterfoliagepatch.config.snowflakes.rate=Rate
+
+betterfoliagepatch.config.rates=Leaf Rates
+betterfoliagepatch.config.rates.particleTypes=By Particle Type
+betterfoliagepatch.config.rates.blocks=By Block

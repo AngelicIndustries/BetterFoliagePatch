@@ -1,0 +1,21 @@
+{
+	"modListVersion": 2,
+	"modList": [{
+		"modid": "${modId}",
+		"name": "${modName}",
+		"description": "Falling leaves for Better Foliage - Legacy Edition that drift with the wind, float on water and burn in lava, plus leaves on hit, decay bursts and snowflakes. Based on Fallingleaves.",
+		"version": "${modVersion}",
+		"mcversion": "${minecraftVersion}",
+		"url": "https://github.com/AngelicIndustries/BetterFoliagePatch",
+		"updateUrl": "",
+		"authorList": ["Angelic Industries"],
+		"credits": "Kynake and octarine-noise (Better Foliage), RandomMcSomethin and Fourmisain (Fallingleaves)",
+		"logoFile": "",
+		"screenshots": [],
+		"parent": "",
+		"requiredMods": ["BetterFoliage"],
+		"dependencies": ["BetterFoliage"],
+		"dependants": [],
+		"useDependencyInformation": false
+	}]
+}
