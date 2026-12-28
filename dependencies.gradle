@@ -1,6 +1,6 @@
 dependencies {
     // The patched mod. 2.0.1 is the oldest release with the classes and hooks the mixins target.
-    devOnlyNonPublishable(rfg.deobf("maven.modrinth:better-foliage-legacy-edition:2.1.0"))
+    devOnlyNonPublishable(rfg.deobf("maven.modrinth:better-foliage-legacy-edition:2.2.0"))
 
     testImplementation("junit:junit:4.13.2")
 

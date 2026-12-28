@@ -3,8 +3,6 @@ package industries.angelic.betterfoliagepatch.client;
 import net.minecraft.util.IIcon;
 import net.minecraft.world.World;
 
-import org.lwjgl.opengl.GL11;
-
 import mods.betterfoliage.client.render.particles.ParticleRenderer;
 import mods.betterfoliage.config.Configs;
 import mods.betterfoliage.utils.MathUtils;
@@ -30,9 +28,6 @@ public class SnowflakeParticle extends ParticleRenderer {
 
     @Override
     protected void render() {
-        if (Configs.FallingLeaves.opacityHack) {
-            GL11.glDepthMask(true);
-        }
         calculateQuadCenter(posX, posY, posZ, prevPosX, prevPosY, prevPosZ);
         renderBillboardQuad();
     }
